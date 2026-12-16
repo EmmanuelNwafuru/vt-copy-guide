@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Copy trading on VT Markets: a plain-English walkthrough</title>
+  <meta name="description" content="A screen-by-screen guide to opening a VT Markets account, funding it, and copying a strategy. Written for people who would rather understand the risk than chase a promise.">
+  <meta name="theme-color" content="#f2eee4">
+  <meta property="og:title" content="Copy trading on VT Markets: a plain-English walkthrough">
+  <meta property="og:description" content="Open an account, fund it, copy a strategy, and keep the risk on a leash. Forex is risky. Not financial advice.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Instrument+Sans:ital,wght@0,400..700;1,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Open Ledger, back to top">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="23" height="23" rx="1.5"></rect>
+          <path d="M8 18.5V9.5h10"></path>
+          <path d="M8 18.5l8.5-8.5"></path>
+          <circle cx="19" cy="19" r="2.4"></circle>
+        </svg>
+        <span class="brand-word">Open Ledger</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Main">
+        <a href="#guide">The walkthrough</a>
+        <a href="#read">Read a strategy</a>
+        <a href="#risk">Risk</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn-small" href="https://www.vtmarkets.com/" data-link="affiliate" target="_blank" rel="noopener sponsored">
+        Open VT Markets <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> VT Markets · Copy trading, explained</p>
+          <h1>Copy the trades.<br><em>Keep the risk</em> on a leash.</h1>
+          <p class="lede">
+            A screen-by-screen walkthrough for opening a VT Markets account, funding it, and choosing a
+            strategy to copy. Written for people who would rather understand the downside than chase a promise.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="https://www.vtmarkets.com/" data-link="affiliate" target="_blank" rel="noopener sponsored">
+              Open a VT Markets account <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-ghost" href="https://www.vtmarkets.com/" data-link="strategy" target="_blank" rel="noopener">
+              View the strategy <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="micro">Affiliate link · Forex and CFDs are risky · Not financial advice · 18+</p>
+        </div>
+
+        <aside class="ticket" aria-label="Strategy note summary">
+          <div class="ticket-head">
+            <span class="mono-label">Strategy note</span>
+            <span class="mono-label">No. 001</span>
+          </div>
+          <p class="ticket-title">Follow the trades.<br>Own the risk.</p>
+          <dl class="ticket-list">
+            <div><dt>Broker</dt><dd>VT Markets</dd></div>
+            <div><dt>Product</dt><dd>Copy trading</dd></div>
+            <div><dt>Market</dt><dd>Forex · Metals</dd></div>
+            <div><dt>Allocation</dt><dd>Yours to set</dd></div>
+            <div><dt>Exit</dt><dd>Pause anytime</dd></div>
+          </dl>
+          <div class="ticket-perf" aria-hidden="true"></div>
+          <div class="ticket-foot">
+            <span>Risk: high</span>
+            <span>18+</span>
+            <span>Keep this note</span>
+          </div>
+          <div class="barcode" aria-hidden="true"></div>
+          <span class="stamp" aria-hidden="true">Not advice</span>
+        </aside>
+      </div>
+
+      <div class="wrap">
+        <ul class="hero-facts">
+          <li><span>01</span> About 10–15 minutes</li>
+          <li><span>02</span> ID and a deposit needed</li>
+          <li><span>03</span> You set the allocation</li>
+          <li><span>04</span> You can stop anytime</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>Forex is risky</span><span class="sep">✳</span>
+        <span>Not financial advice</span><span class="sep">✳</span>
+        <span>Past performance is not a forecast</span><span class="sep">✳</span>
+        <span>You can lose your deposit</span><span class="sep">✳</span>
+        <span>Affiliate link disclosed</span><span class="sep">✳</span>
+        <span>18+</span><span class="sep">✳</span>
+        <span>Forex is risky</span><span class="sep">✳</span>
+        <span>Not financial advice</span><span class="sep">✳</span>
+        <span>Past performance is not a forecast</span><span class="sep">✳</span>
+        <span>You can lose your deposit</span><span class="sep">✳</span>
+        <span>Affiliate link disclosed</span><span class="sep">✳</span>
+        <span>18+</span><span class="sep">✳</span>
+      </div>
+    </div>
+
+    <!-- ================= INTRO ================= -->
+    <section class="intro">
+      <div class="wrap intro-grid">
+        <h2 class="display">From zero to copying,<br>screen by screen.</h2>
+        <div class="intro-side">
+          <p>
+            Six steps, in the order you will actually meet them. No jargon walls. No “to the moon”.
+            If a step can change by region or app version, I say so instead of pretending otherwise.
+          </p>
+          <p class="micro">
+            The screens below are illustrations of the flow, not official VT Markets screenshots.
+            Menu names can differ between the app, the web portal, and your region. When in doubt,
+            use the search inside the app or ask VT Markets support.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STEPS ================= -->
+    <section class="steps" id="guide" aria-label="Step-by-step guide">
+      <div class="wrap">
+
+        <!-- STEP 1 -->
+        <article class="step" id="step-1">
+          <div class="step-copy">
+            <p class="step-meta"><span class="step-no">01</span><span class="step-kicker">Create your account</span></p>
+            <h3>Start with the link, not a search result.</h3>
+            <p>
+              Use the button on this page so you land on the right VT Markets page. Then sign up with an
+              email you actually check, a strong password, and your real country of residence.
+            </p>
+            <ul class="ticks">
+              <li>Use your legal name. Mismatched details slow down verification later.</li>
+              <li>One account per person. Duplicate accounts tend to get frozen.</li>
+              <li>Save the login somewhere safer than a notes app screenshot.</li>
+            </ul>
+            <p class="step-tip"><span>Tip</span> If the sign-up page offers a demo account, take it. You can click through the platform before a cent is at stake.</p>
+          </div>
+          <figure class="screen-panel">
+            <div class="phone" role="img" aria-label="Illustration of a VT Markets sign-up screen with email, password and country fields">
+              <div class="phone-screen">
+                <div class="m-status"><span>9:41</span><span class="m-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="m-appbar"><span class="m-logo">VT Markets</span><span class="m-appbar-action">Sign up</span></div>
+                <div class="m-body">
+                  <p class="m-eyebrow">Step 1 of 3</p>
+                  <p class="m-title">Create your account</p>
+                  <p class="m-sub">Takes about two minutes.</p>
+                  <div class="m-field"><span>Email</span><div class="m-input">you@email.com</div></div>
+                  <div class="m-field"><span>Password</span><div class="m-input"><i class="m-dots">••••••••</i><i class="m-eye"></i></div></div>
+                  <div class="m-field"><span>Country of residence</span><div class="m-input m-select">Select country <i class="m-caret"></i></div></div>
+                  <div class="m-check"><i class="m-box"></i><span>I agree to the terms and risk disclosure</span></div>
+                  <div class="m-btn">Create account</div>
+                  <p class="m-foot">Already registered? <b>Log in</b></p>
+                </div>
+                <div class="m-tabbar"><span class="on"></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <figcaption>Illustrative screen · Sign-up</figcaption>
+          </figure>
+        </article>
+
+        <!-- STEP 2 -->
+        <article class="step" id="step-2">
+          <div class="step-copy">
+            <p class="step-meta"><span class="step-no">02</span><span class="step-kicker">Verify your identity</span></p>
+            <h3>Do the ID check early. It unlocks everything else.</h3>
+            <p>
+              Regulated brokers have to know who you are. Keep a government ID and, if asked, a recent
+              proof of address nearby. Photos should be sharp, flat, and free of glare.
+            </p>
+            <ul class="ticks">
+              <li>Details on the ID should match the name on your account.</li>
+              <li>Approval times vary by region. Check your spam folder for follow-ups.</li>
+              <li>Never send documents to anyone in a DM. Upload them only inside the official portal.</li>
+            </ul>
+            <p class="step-tip"><span>Tip</span> This is also a good moment to check that the broker is regulated for your country. It is the boring question that matters most.</p>
+          </div>
+          <figure class="screen-panel">
+            <div class="phone" role="img" aria-label="Illustration of an identity verification screen with document upload cards">
+              <div class="phone-screen">
+                <div class="m-status"><span>9:41</span><span class="m-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="m-appbar"><span class="m-back">‹</span><span class="m-appbar-title">Verification</span><span class="m-appbar-action">Help</span></div>
+                <div class="m-body">
+                  <div class="m-progress"><span class="done"></span><span class="on"></span><span></span></div>
+                  <p class="m-eyebrow">Step 2 of 3</p>
+                  <p class="m-title">Verify your identity</p>
+                  <p class="m-sub">One clear photo beats five blurry ones.</p>
+                  <div class="m-upload">
+                    <span class="m-doc"><i></i></span>
+                    <b>Government ID</b>
+                    <small>Passport, licence or national ID</small>
+                    <span class="m-ghost-btn">Upload</span>
+                  </div>
+                  <div class="m-upload m-upload-small">
+                    <span class="m-doc"><i></i></span>
+                    <b>Proof of address</b>
+                    <small>If requested</small>
+                    <span class="m-chev">›</span>
+                  </div>
+                  <div class="m-note">Your documents go to the broker, not to me. I never ask for them.</div>
+                  <div class="m-btn">Submit for review</div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustrative screen · KYC</figcaption>
+          </figure>
+        </article>
+
+        <!-- STEP 3 -->
+        <article class="step" id="step-3">
+          <div class="step-copy">
+            <p class="step-meta"><span class="step-no">03</span><span class="step-kicker">Fund carefully</span></p>
+            <h3>Deposit like it is money you may not see again.</h3>
+            <p>
+              Once you are verified, open the cashier and choose a deposit method available in your region.
+              Start smaller than feels exciting. You can always add later. You cannot always add back.
+            </p>
+            <ul class="ticks">
+              <li>Minimums, fees and methods differ by region and account type. Check the cashier before you commit.</li>
+              <li>Use an account currency you understand, so the platform is not doing surprise maths for you.</li>
+              <li>Keep a “risk budget” separate from rent, food, and emergency money.</li>
+            </ul>
+            <p class="step-tip"><span>Tip</span> Before depositing, decide the maximum you are willing to lose. Write it down. That number is your real starting capital.</p>
+          </div>
+          <figure class="screen-panel">
+            <div class="phone" role="img" aria-label="Illustration of a deposit cashier screen with payment methods and an amount field">
+              <div class="phone-screen">
+                <div class="m-status"><span>9:41</span><span class="m-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="m-appbar"><span class="m-back">‹</span><span class="m-appbar-title">Cashier</span><span class="m-appbar-action">History</span></div>
+                <div class="m-body">
+                  <div class="m-balance">
+                    <span>Account balance</span>
+                    <b>$ --.--</b>
+                    <small>Figure varies. This is an illustration.</small>
+                  </div>
+                  <p class="m-label">Choose a deposit method</p>
+                  <div class="m-method"><span class="m-method-icon card"></span><span><b>Card</b><small>Debit / credit</small></span><i class="m-chev">›</i></div>
+                  <div class="m-method"><span class="m-method-icon bank"></span><span><b>Bank transfer</b><small>Local or international</small></span><i class="m-chev">›</i></div>
+                  <div class="m-method"><span class="m-method-icon wallet"></span><span><b>E-wallet</b><small>Where available</small></span><i class="m-chev">›</i></div>
+                  <div class="m-field"><span>Amount (USD)</span><div class="m-input m-amount">0.00</div></div>
+                  <div class="m-warning">Only deposit what you can afford to lose.</div>
+                  <div class="m-btn">Continue</div>
+                  <p class="m-foot">Fees and minimums vary by method and region.</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustrative screen · Deposit</figcaption>
+          </figure>
+        </article>
+
+        <!-- STEP 4 -->
+        <article class="step" id="step-4">
+          <div class="step-copy">
+            <p class="step-meta"><span class="step-no">04</span><span class="step-kicker">Find copy trading</span></p>
+            <h3>Go to Copy Trading. Then look before you leap.</h3>
+            <p>
+              In the VT Markets app or client portal, open <strong>Copy Trading</strong>. You will see a
+              list of strategy providers. This is a marketplace, not a recommendation engine.
+              Popularity is not a risk score.
+            </p>
+            <ul class="ticks">
+              <li>Filter by market, risk, and history length if the filters exist in your version.</li>
+              <li>Open several strategies before choosing one. Compare drawdown, not just return.</li>
+              <li>If you are here for my strategy, use the strategy link on this page to find the exact one.</li>
+            </ul>
+            <p class="step-tip"><span>Tip</span> A strategy with a beautiful return line and a brutal drawdown is a rollercoaster with good marketing.</p>
+          </div>
+          <figure class="screen-panel">
+            <div class="phone" role="img" aria-label="Illustration of a copy trading strategy list screen">
+              <div class="phone-screen">
+                <div class="m-status"><span>9:41</span><span class="m-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="m-appbar"><span class="m-appbar-title">Copy Trading</span><span class="m-search" aria-hidden="true"></span></div>
+                <div class="m-body">
+                  <div class="m-tabs"><span class="on">Discover</span><span>My copies</span></div>
+                  <div class="m-chips"><span class="on">All</span><span>Forex</span><span>Gold</span><span>Low risk</span></div>
+                  <div class="m-strategy m-strategy-hero">
+                    <span class="m-avatar">You</span>
+                    <span class="m-strategy-copy"><b>This strategy</b><small>FX · Metals · The one linked here</small></span>
+                    <span class="m-view">View</span>
+                  </div>
+                  <div class="m-strategy"><span class="m-avatar sk"></span><span class="m-strategy-copy"><i class="sk-line w70"></i><i class="sk-line w45"></i></span><span class="sk-pill"></span></div>
+                  <div class="m-strategy"><span class="m-avatar sk"></span><span class="m-strategy-copy"><i class="sk-line w60"></i><i class="sk-line w40"></i></span><span class="sk-pill"></span></div>
+                  <div class="m-strategy"><span class="m-avatar sk"></span><span class="m-strategy-copy"><i class="sk-line w75"></i><i class="sk-line w35"></i></span><span class="sk-pill"></span></div>
+                  <div class="m-strategy"><span class="m-avatar sk"></span><span class="m-strategy-copy"><i class="sk-line w55"></i><i class="sk-line w45"></i></span><span class="sk-pill"></span></div>
+                  <p class="m-foot center">Names and figures omitted · Check the live app</p>
+                </div>
+                <div class="m-tabbar"><span></span><span class="on"></span><span></span><span></span></div>
+              </div>
+            </div>
+            <figcaption>Illustrative screen · Copy trading list</figcaption>
+          </figure>
+        </article>
+
+        <!-- STEP 5 -->
+        <article class="step" id="step-5">
+          <div class="step-copy">
+            <p class="step-meta"><span class="step-no">05</span><span class="step-kicker">Set your allocation</span></p>
+            <h3>Copy the method, size it for your own life.</h3>
+            <p>
+              Open the strategy page and read it like a used-car listing: history, drawdown, fees, style.
+              Then set an allocation you could stomach losing entirely. Copy trading mirrors the
+              provider's trades proportionally, but your result will not be identical.
+            </p>
+            <ul class="ticks">
+              <li>Slippage, spreads, latency, fees and different allocation all change your outcome.</li>
+              <li>Start small. You can increase later with a calmer head.</li>
+              <li>Never copy with money that has a deadline attached to it.</li>
+            </ul>
+            <p class="step-tip"><span>Tip</span> If the allocation slider makes your stomach drop, that is information. Move it down.</p>
+          </div>
+          <figure class="screen-panel">
+            <div class="phone" role="img" aria-label="Illustration of a strategy detail screen with a chart, risk stats and an allocation control">
+              <div class="phone-screen">
+                <div class="m-status"><span>9:41</span><span class="m-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="m-appbar"><span class="m-back">‹</span><span class="m-appbar-title">Strategy</span><span class="m-appbar-action">Share</span></div>
+                <div class="m-body">
+                  <div class="m-chart">
+                    <svg viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="grid" d="M0 20h220M0 40h220M0 60h220"></path>
+                      <path class="area" d="M0 62 C 18 58, 26 64, 40 50 S 64 46, 76 52 S 96 30, 112 36 S 134 22, 150 28 S 176 14, 190 20 S 208 12, 220 16 L 220 80 L 0 80 Z"></path>
+                      <path class="line" d="M0 62 C 18 58, 26 64, 40 50 S 64 46, 76 52 S 96 30, 112 36 S 134 22, 150 28 S 176 14, 190 20 S 208 12, 220 16"></path>
+                    </svg>
+                    <span class="m-chart-tag">Illustrative curve</span>
+                  </div>
+                  <div class="m-stats">
+                    <div><span>Return</span><b>--</b></div>
+                    <div><span>Max drawdown</span><b>--</b></div>
+                    <div><span>Risk</span><b>--</b></div>
+                    <div><span>Fee</span><b>--</b></div>
+                  </div>
+                  <div class="m-alloc">
+                    <div class="m-alloc-head"><span>Copy amount</span><b>25% <small>of balance</small></b></div>
+                    <div class="m-slider"><i style="width:38%"></i><span style="left:38%"></span></div>
+                    <small class="m-alloc-note">You choose. Example only, not a recommendation.</small>
+                  </div>
+                  <div class="m-check"><i class="m-box checked"></i><span>I understand I can lose this capital</span></div>
+                  <div class="m-btn">Start copying</div>
+                  <p class="m-foot center">Pause or stop anytime</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustrative screen · Strategy + allocation</figcaption>
+          </figure>
+        </article>
+
+        <!-- STEP 6 -->
+        <article class="step" id="step-6">
+          <div class="step-copy">
+            <p class="step-meta"><span class="step-no">06</span><span class="step-kicker">Monitor, pause, stop</span></p>
+            <h3>Stay in the driver's seat.</h3>
+            <p>
+              Copying is not a deposit. It is a live position that follows someone else's decisions.
+              Check it weekly, not every five minutes. Pause it when you need to. Stop it when the
+              strategy stops matching the risk you signed up for.
+            </p>
+            <ul class="ticks">
+              <li>Know where the pause and stop buttons are before you need them.</li>
+              <li>Review your allocation after big wins and big losses. Both distort judgment.</li>
+              <li>Keep records for tax. Your country's rules are your responsibility.</li>
+            </ul>
+            <p class="step-tip"><span>Tip</span> Screenshot your starting allocation and date. It makes honest reviews much easier later.</p>
+          </div>
+          <figure class="screen-panel">
+            <div class="phone" role="img" aria-label="Illustration of a copy trading management screen with pause and stop controls">
+              <div class="phone-screen">
+                <div class="m-status"><span>9:41</span><span class="m-status-icons"><i></i><i></i><i></i></span></div>
+                <div class="m-appbar"><span class="m-appbar-title">My copy</span><span class="m-appbar-action">Settings</span></div>
+                <div class="m-body">
+                  <div class="m-status-pill"><span class="m-live-dot"></span> Copying</div>
+                  <div class="m-strategy m-strategy-hero">
+                    <span class="m-avatar">You</span>
+                    <span class="m-strategy-copy"><b>This strategy</b><small>Started -- / -- / ----</small></span>
+                  </div>
+                  <div class="m-kv"><span>Allocated</span><b>$ --.--</b></div>
+                  <div class="m-kv"><span>Equity now</span><b>$ --.--</b></div>
+                  <div class="m-kv"><span>Copy P&amp;L</span><b class="m-pnl">--</b></div>
+                  <div class="m-mini-chart">
+                    <svg viewBox="0 0 220 48" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="line" d="M0 34 C 20 30, 30 38, 48 28 S 72 30, 88 24 S 112 32, 132 20 S 160 26, 178 16 S 204 22, 220 12"></path>
+                    </svg>
+                  </div>
+                  <div class="m-actions">
+                    <div class="m-btn m-btn-outline">Pause</div>
+                    <div class="m-btn m-btn-quiet">Stop copying</div>
+                  </div>
+                  <div class="m-note">You stay in control. The provider does not.</div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustrative screen · Manage your copy</figcaption>
+          </figure>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= READ A STRATEGY ================= -->
+    <section class="read" id="read">
+      <div class="wrap read-grid">
+        <div class="read-head">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Field notes</p>
+          <h2 class="display">How to read a strategy card without lying to yourself.</h2>
+          <p class="read-lede">
+            Every number on a strategy page is a rear-view mirror. Useful. Not a windscreen.
+            Here is what each one actually tells you.
+          </p>
+        </div>
+        <dl class="spec-list">
+          <div class="spec">
+            <dt><span>01</span> Total return</dt>
+            <dd>The headline number. It says nothing about the ride it took to get there. A 40% year with a 35% drawdown is a different animal from a 20% year with a 5% drawdown.</dd>
+          </div>
+          <div class="spec">
+            <dt><span>02</span> Max drawdown</dt>
+            <dd>The deepest fall from a peak. This is the closest thing to a pain score. Ask yourself honestly: if this happened on month one, would I stop, panic, or add money? All three answers are useful.</dd>
+          </div>
+          <div class="spec">
+            <dt><span>03</span> Risk score</dt>
+            <dd>A broker label, not a stress test. It is shorthand. Read the history behind it.</dd>
+          </div>
+          <div class="spec">
+            <dt><span>04</span> Copiers</dt>
+            <dd>Popularity. Not quality. A crowd can be right and a crowd can be very wrong.</dd>
+          </div>
+          <div class="spec">
+            <dt><span>05</span> Performance fee</dt>
+            <dd>The provider's cut of profits. Read it before you copy, and factor it into what you actually keep.</dd>
+          </div>
+          <div class="spec">
+            <dt><span>06</span> Track record</dt>
+            <dd>Six good weeks is a sample, not a track record. Look for years, different market conditions, and at least one ugly period.</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="wrap">
+        <blockquote class="pullquote">
+          <p>“Past performance is a rear-view mirror. It is the best one we have, and it is still not a windscreen.”</p>
+          <cite>Not financial advice. Just arithmetic and humility.</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ================= VALUES ================= -->
+    <section class="values" aria-label="What this page stands for">
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> The house rules</p>
+        <div class="values-grid">
+          <article class="value">
+            <span class="value-no">01</span>
+            <h3>Honest numbers</h3>
+            <p>Wins and losses both get posted. A P&amp;L feed that only shows green months is a highlight reel, not a record.</p>
+          </article>
+          <article class="value">
+            <span class="value-no">02</span>
+            <h3>Boring risk</h3>
+            <p>Position sizing, stops, and a maximum loss budget come before any entry. Excitement is a cost, not a feature.</p>
+          </article>
+          <article class="value">
+            <span class="value-no">03</span>
+            <h3>Your call</h3>
+            <p>I explain the process and share what I do. I do not tell you what to do with your money. That part is yours.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RISK ================= -->
+    <section class="risk" id="risk">
+      <div class="wrap risk-inner">
+        <div class="risk-head">
+          <p class="eyebrow light"><span class="dot" aria-hidden="true"></span> Read before you copy anything</p>
+          <h2 class="display">Risk, in plain words.</h2>
+          <p class="risk-lede">
+            Trading forex and CFDs with leverage can wipe out your deposit quickly. Copy trading moves
+            the decisions to someone else. It does not move the risk.
+          </p>
+        </div>
+        <ul class="risk-list">
+          <li><span>01</span><p><strong>You can lose all of your deposit.</strong> Leverage magnifies gains and losses. Never trade money you need for rent, food, debt, or an emergency.</p></li>
+          <li><span>02</span><p><strong>Past performance is not a forecast.</strong> A strategy can have a beautiful history and still break next month.</p></li>
+          <li><span>03</span><p><strong>Your results will not match mine exactly.</strong> Slippage, spreads, latency, fees, and different allocation all change the outcome.</p></li>
+          <li><span>04</span><p><strong>Providers are not superheroes.</strong> They can be wrong, change style, take too much risk, or stop trading.</p></li>
+          <li><span>05</span><p><strong>Fees and spreads are always there.</strong> They are charged whether the trade wins or loses, and they compound.</p></li>
+          <li><span>06</span><p><strong>This is not financial advice.</strong> I am not your broker, advisor, or fiduciary. VT Markets is the broker. Use their official documents for the legal facts.</p></li>
+        </ul>
+        <div class="risk-flags">
+          <p class="big-line">If you cannot afford to lose it, do not copy it.</p>
+          <div class="disclosure">
+            <p><strong>Affiliate disclosure:</strong> I may earn a commission if you open an account through the links on this page. That does not change what you pay, and it does not buy you a guarantee. You can also find VT Markets directly.</p>
+            <p><strong>Risk warning:</strong> Trading leveraged products carries a high level of risk and may not be suitable for everyone. 18+. Check VT Markets' official risk disclosure and the rules for your country.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq" id="faq">
+      <div class="wrap faq-grid">
+        <div class="faq-head">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Questions people actually ask</p>
+          <h2 class="display">The FAQ.</h2>
+          <p class="micro">Short answers. No hedging hidden in footnotes.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How much money do I need to start?</summary>
+            <p>VT Markets sets its own minimums, and they change by region and account type, so check the current number on their site. My honest suggestion: start smaller than you think. The first goal is learning how the platform behaves, not making rent.</p>
+          </details>
+          <details>
+            <summary>Can I lose more than I deposit?</summary>
+            <p>You can lose the entire deposit, and that alone is enough reason to size carefully. Whether a balance can go negative depends on the broker, the product, and your region's rules. Ask VT Markets directly about negative balance protection where you live.</p>
+          </details>
+          <details>
+            <summary>Can I stop copying at any time?</summary>
+            <p>Yes. Copy trading is designed to be paused or stopped from your account. Know where those buttons are before you start. You remain in control of your allocation, not the strategy's trades while you are copying.</p>
+          </details>
+          <details>
+            <summary>Do I pay you a fee?</summary>
+            <p>Strategy providers may charge a performance fee on profitable copies, and the broker shows the fee on the strategy page. Read it before you copy. I do not take money from you directly, and I do not ask for deposits, cards, or ID in a DM. Anyone who does is not me.</p>
+          </details>
+          <details>
+            <summary>Why do you use an affiliate link?</summary>
+            <p>It is one way the work of making this guide gets funded. I may earn a commission if you open an account through it, at no change to what you pay. It does not buy a promise about your results. If you would rather not use it, find VT Markets directly and the guide still applies.</p>
+          </details>
+          <details>
+            <summary>What if I do not want to copy your strategy?</summary>
+            <p>Then do not. The walkthrough works for any VT Markets strategy, or for a demo account while you learn. Copy trading is one tool, not a personality.</p>
+          </details>
+          <details>
+            <summary>Is this financial advice?</summary>
+            <p>No. It is an educational walkthrough written by someone who trades. It cannot know your income, debts, goals, or tax situation. If you need advice you can rely on, speak to a licensed professional in your country.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="final-cta">
+      <div class="wrap final-inner">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Your move</p>
+        <h2 class="display">A guide is not a guarantee.<br>That is the point.</h2>
+        <p class="final-sub">If the process makes sense and the risk makes sense, here are the two doors. Walk through slowly.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ink" href="https://www.vtmarkets.com/" data-link="affiliate" target="_blank" rel="noopener sponsored">
+            Open a VT Markets account <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn-outline-ink" href="https://www.vtmarkets.com/" data-link="strategy" target="_blank" rel="noopener">
+            View the strategy <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="micro">Affiliate link · Forex is risky · Not financial advice · 18+</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <a class="brand" href="#top" aria-label="Open Ledger, back to top">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="23" height="23" rx="1.5"></rect>
+          <path d="M8 18.5V9.5h10"></path>
+          <path d="M8 18.5l8.5-8.5"></path>
+          <circle cx="19" cy="19" r="2.4"></circle>
+        </svg>
+        <span class="brand-word">Open Ledger</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#guide">Walkthrough</a>
+        <a href="#risk">Risk</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.vtmarkets.com/" data-link="affiliate" target="_blank" rel="noopener sponsored">VT Markets ↗</a>
+      </nav>
+      <div class="footer-social" aria-label="Social">
+        <a href="#" data-link="instagram" hidden>Instagram</a>
+        <a href="#" data-link="x" hidden>X</a>
+        <a href="#" data-link="tiktok" hidden>TikTok</a>
+        <a href="#" data-link="youtube" hidden>YouTube</a>
+      </div>
+    </div>
+
+    <div class="wrap footer-legal">
+      <p>
+        <strong>Risk warning.</strong> Trading forex and CFDs with leverage involves a high level of risk and
+        is not suitable for everyone. You can lose more than you invest in some jurisdictions. Past performance
+        does not predict future results. Copy trading carries the risk of following someone else's mistakes,
+        plus slippage, fees, and technical delays. Only use money you can afford to lose. 18+.
+      </p>
+      <p>
+        <strong>Not financial advice.</strong> Open Ledger is an independent educational guide. It is not
+        operated by VT Markets and is not a broker, fund, or advisory service. Nothing here is a recommendation
+        to buy or sell any product. Do your own research and consult a licensed professional where needed.
+      </p>
+      <p>
+        <strong>Affiliate disclosure.</strong> Some links on this page are affiliate links. If you open an
+        account through them, I may earn a commission at no extra cost to you. VT Markets and its logos belong
+        to their respective owners.
+      </p>
+      <p class="footer-meta"><span>© <span id="year">2026</span> Open Ledger</span><span>Made for humans who read footnotes.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

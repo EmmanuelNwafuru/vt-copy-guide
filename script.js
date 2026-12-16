@@ -1,0 +1,75 @@
+/* =========================================================
+   OPEN LEDGER · site behaviour
+   ---------------------------------------------------------
+   EDIT THE LINKS BELOW. Everything else updates itself.
+   ========================================================= */
+
+const LINKS = {
+  // Your VT Markets affiliate link goes here:
+  affiliate: "https://www.vtmarkets.com/",
+
+  // The shareable link to your strategy / copy-trading profile:
+  strategy: "https://www.vtmarkets.com/",
+
+  // Social profiles. Leave empty ("") to hide that link.
+  instagram: "",
+  x: "",
+  tiktok: "",
+  youtube: "",
+};
+
+// -------- apply links --------
+document.querySelectorAll("[data-link]").forEach((el) => {
+  const key = el.getAttribute("data-link");
+  const url = LINKS[key];
+  if (!url) {
+    el.hidden = true;
+    return;
+  }
+  el.href = url;
+  if (key === "instagram" || key === "x" || key === "tiktok" || key === "youtube") {
+    el.hidden = false;
+  }
+});
+
+// -------- scroll progress --------
+const progressBar = document.querySelector(".scroll-progress span");
+
+function updateProgress() {
+  if (!progressBar) return;
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const ratio = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+  progressBar.style.transform = `scaleX(${ratio})`;
+}
+
+window.addEventListener("scroll", updateProgress, { passive: true });
+window.addEventListener("resize", updateProgress);
+updateProgress();
+
+// -------- gentle reveal --------
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const revealables = document.querySelectorAll(
+  ".step-copy, .screen-panel, .spec, .pullquote, .value, .risk-head, .faq-head, .final-inner"
+);
+
+if (!prefersReducedMotion && "IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.08, rootMargin: "0px 0px -6% 0px" }
+  );
+
+  revealables.forEach((el) => {
+    el.classList.add("will-reveal");
+    observer.observe(el);
+  });
+}
+
+// -------- footer year --------
+const year = document.getElementById("year");
+if (year) year.textContent = String(new Date().getFullYear());
