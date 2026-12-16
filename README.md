@@ -7,11 +7,15 @@ A one-page, static guide for people who want to copy a strategy on VT Markets wi
 Plain HTML, CSS, and a little vanilla JavaScript. No framework, no build step, no dependencies.
 
 ```
-index.html    all content and the illustrated screens
+index.html    all content, the illustrated walkthrough and the screenshot gallery
 styles.css    the design system
 script.js     link config, scroll progress, reveal animations
-assets/       favicon
+assets/       favicon and screens/ (official VT Markets screenshots, WebP)
 ```
+
+## The screenshot gallery
+
+The 14 screens in `assets/screens/` were extracted from VT Markets' official help-guide PDFs (registration, live account opening, copy-trading subscription) and are shown in the "actual screens" section. They belong to VT Markets and are reproduced for instruction; replace or remove them if your use requires it.
 
 ## Before deploying: set your links
 
@@ -32,13 +36,14 @@ Every button with `data-link="affiliate"` or `data-link="strategy"` is updated a
 
 ## Swapping the illustrated screens for real screenshots
 
-Each step contains a `.phone` mockup. To use a real screenshot, replace the mockup inside the `.screen-panel` with:
+The walkthrough steps still use `.phone` mockups on purpose - they show one clean flow. The real screens live in the gallery section (`.screens-grid`). To add one, drop a WebP into `assets/screens/` and add a card:
 
 ```html
-<img src="assets/step-1.png" alt="VT Markets sign-up screen" width="540" height="1080">
+<figure class="screen-card">
+  <img src="assets/screens/your-screen.webp" alt="What the screen shows" width="810" height="900" loading="lazy" decoding="async">
+  <figcaption><span class="screen-tag">Open</span><b>Card title</b><small>One-line explanation.</small></figcaption>
+</figure>
 ```
-
-Keep the `figcaption` honest ("VT Markets sign-up screen" rather than "Illustrative screen").
 
 ## Local preview
 
