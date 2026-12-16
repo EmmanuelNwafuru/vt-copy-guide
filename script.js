@@ -6,10 +6,10 @@
 
 const LINKS = {
   // Your VT Markets affiliate link goes here:
-  affiliate: "https://www.vtmarkets.com/",
+  affiliate: "https://vtm.pro/la5-com/global/BbKsR326",
 
   // The shareable link to your strategy / copy-trading profile:
-  strategy: "https://www.vtmarkets.com/",
+  strategy: "https://www.vtmarkets.com/trade-now/?sub1=spid_MTY2NjQwMg%3D%3D&affid=7449194&platform=copytrading&autoCertification=false",
 
   // Social profiles. Leave empty ("") to hide that link.
   instagram: "",
