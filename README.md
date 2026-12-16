@@ -13,9 +13,9 @@ script.js     link config, scroll progress, reveal animations
 assets/       favicon and screens/ (official VT Markets screenshots, WebP)
 ```
 
-## The screenshot gallery
+## The official screenshots
 
-The 14 screens in `assets/screens/` were extracted from VT Markets' official help-guide PDFs (registration, live account opening, copy-trading subscription) and are shown in the "actual screens" section. They belong to VT Markets and are reproduced for instruction; replace or remove them if your use requires it.
+The 16 screens in `assets/screens/` were extracted from VT Markets' official help-guide PDFs (registration, live account opening, copy-trading subscription) and placed inside the matching walkthrough steps as horizontally scrollable strips. They belong to VT Markets and are reproduced for instruction; replace or remove them if your use requires it.
 
 ## Before deploying: set your links
 
@@ -34,16 +34,18 @@ const LINKS = {
 
 Every button with `data-link="affiliate"` or `data-link="strategy"` is updated automatically. Empty social links are hidden.
 
-## Swapping the illustrated screens for real screenshots
+## Adding more screenshots
 
-The walkthrough steps still use `.phone` mockups on purpose - they show one clean flow. The real screens live in the gallery section (`.screens-grid`). To add one, drop a WebP into `assets/screens/` and add a card:
+Where no official screen exists, the step keeps a `.phone` illustration. To add a real screen to a step, drop a WebP into `assets/screens/` and add a card inside that step's `.shot-strip`:
 
 ```html
-<figure class="screen-card">
+<figure class="shot">
   <img src="assets/screens/your-screen.webp" alt="What the screen shows" width="810" height="900" loading="lazy" decoding="async">
-  <figcaption><span class="screen-tag">Open</span><b>Card title</b><small>One-line explanation.</small></figcaption>
+  <b>Card title</b>
 </figure>
 ```
+
+Add class `wide` for landscape screenshots or `solo` when it is the only one. Keep the `figcaption` honest about what is official and what is illustrated.
 
 ## Local preview
 
