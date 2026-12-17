@@ -1216,7 +1216,7 @@ ul, ol { padding: 0; list-style: none; }
 .guide-cards {
   display: grid;
   gap: clamp(14px, 2vw, 22px);
-  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   padding-bottom: clamp(64px, 9vw, 120px);
 }
 .guide-card {
@@ -1234,6 +1234,7 @@ ul, ol { padding: 0; list-style: none; }
 .guide-card[hidden] { display: none; }
 .guide-card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: top;
