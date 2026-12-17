@@ -886,7 +886,7 @@ ul, ol { padding: 0; list-style: none; }
 .shot-strip::-webkit-scrollbar-thumb { background: var(--line-strong); }
 .shot-strip::-webkit-scrollbar-track { background: transparent; }
 .shot {
-  flex: 0 0 186px;
+  flex: 0 0 220px;
   scroll-snap-align: start;
   margin: 0;
   display: grid;
@@ -1284,13 +1284,13 @@ ul, ol { padding: 0; list-style: none; }
 .guide-steps strong { color: var(--ink); }
 .guide-shots {
   display: grid;
-  gap: clamp(12px, 2vw, 18px);
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr));
   margin-top: 24px;
 }
 .guide-shot { margin: 0; display: grid; gap: 7px; align-content: start; }
 .guide-shot img { width: 100%; height: auto; border: 1px solid var(--line); background: #fff; }
-.guide-shot.tall img { max-height: 430px; object-fit: contain; object-position: top; }
+.guide-shot a { display: block; cursor: zoom-in; }
 .guide-shot figcaption { font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .guide-note {
   margin-top: 24px;

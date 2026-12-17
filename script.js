@@ -85,6 +85,18 @@ if (!prefersReducedMotion && "IntersectionObserver" in window) {
   });
 }
 
+// -------- open guide screenshots at full size --------
+document.querySelectorAll(".guide-shot img").forEach((img) => {
+  if (img.closest("a")) return;
+  const link = document.createElement("a");
+  link.href = img.currentSrc || img.src;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.setAttribute("aria-label", "Open full-size screenshot");
+  img.replaceWith(link);
+  link.appendChild(img);
+});
+
 // -------- footer year --------
 const year = document.getElementById("year");
 if (year) year.textContent = String(new Date().getFullYear());
