@@ -7,15 +7,24 @@ A one-page, static guide for people who want to copy a strategy on VT Markets wi
 Plain HTML, CSS, and a little vanilla JavaScript. No framework, no build step, no dependencies.
 
 ```
-index.html    all content, the illustrated walkthrough and the screenshot gallery
-styles.css    the design system
-script.js     link config, scroll progress, reveal animations
-assets/       favicon and screens/ (official VT Markets screenshots, WebP)
+index.html          landing page: hero, 6-step walkthrough, strategy notes, risk, FAQ
+guides/             the field manual: hub + 4 long-form guide pages
+styles.css          the design system
+script.js           link config, guide filters, scroll progress, reveal animations
+assets/             favicon, screens/ (official screenshots from the PDFs), web/ (screens pulled from VT Markets' online guides)
 ```
+
+## The guides
+
+- `guides/index.html` - hub with category tabs
+- `guides/account.html` - register, verify, open a trading account, demo
+- `guides/funding.html` - deposit, withdraw, delays
+- `guides/copy-trading.html` - Copy Trading account, discover, review, subscribe, manage
+- `guides/strategies.html` - metrics, mistakes, diversification, basics
 
 ## The official screenshots
 
-The 16 screens in `assets/screens/` were extracted from VT Markets' official help-guide PDFs (registration, live account opening, copy-trading subscription) and placed inside the matching walkthrough steps as horizontally scrollable strips. They belong to VT Markets and are reproduced for instruction; replace or remove them if your use requires it.
+The screens in `assets/screens/` were extracted from VT Markets' official help-guide PDFs and placed inside the matching walkthrough steps as horizontally scrollable strips. The screens in `assets/web/` were pulled from VT Markets' own online guides (registration, verification, funding, demo, copy trading, strategy selection) and used on the guide pages. They belong to VT Markets and are reproduced for instruction; replace or remove them if your use requires it.
 
 ## Before deploying: set your links
 

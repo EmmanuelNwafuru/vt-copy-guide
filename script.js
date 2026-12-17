@@ -32,6 +32,21 @@ document.querySelectorAll("[data-link]").forEach((el) => {
   }
 });
 
+// -------- guide hub filters --------
+const guideTabs = document.querySelector("[data-guide-tabs]");
+if (guideTabs) {
+  const guideCards = [...document.querySelectorAll("[data-guide]")];
+  guideTabs.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-filter]");
+    if (!button) return;
+    guideTabs.querySelectorAll("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+    const filter = button.dataset.filter;
+    guideCards.forEach((card) => {
+      card.hidden = filter !== "all" && card.dataset.guide !== filter;
+    });
+  });
+}
+
 // -------- scroll progress --------
 const progressBar = document.querySelector(".scroll-progress span");
 
